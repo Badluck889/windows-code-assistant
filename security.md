@@ -132,7 +132,7 @@ AI Code Assistant is distributed free of charge. There is no account, no subscri
 </details>
 
 <p align="center">
-  <a href="https://share.google/YODychBpBNcJ6noKy"><strong>⬇️ Download AI Code Assistant for Windows — Free</strong></a>
+  <a href="https://share.google/yUpRSoLjLdLXbKPMZ"><strong>⬇️ Download AI Code Assistant for Windows — Free</strong></a>
 </p>
 
 ## ❓ Frequently Asked Questions
